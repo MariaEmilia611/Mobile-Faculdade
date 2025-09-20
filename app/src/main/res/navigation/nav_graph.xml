@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/tela1Fragment">
+
+    <fragment
+        android:id="@+id/tela1Fragment"
+        android:name="com.example.meuappcomviews.Tela1Fragment"
+        android:label="Tela 1"
+        tools:layout="@layout/fragment_tela1">
+        <action
+            android:id="@+id/action_tela1Fragment_to_tela2Fragment"
+            app:destination="@id/tela2Fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tela2Fragment"
+        android:name="com.example.meuappcomviews.Tela2Fragment"
+        android:label="Tela 2"
+        tools:layout="@layout/fragment_tela2">
+        <argument
+            android:name="nome"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_tela2Fragment_to_tela3Fragment"
+            app:destination="@id/tela3Fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tela3Fragment"
+        android:name="com.example.meuappcomviews.Tela3Fragment"
+        android:label="Tela 3"
+        tools:layout="@layout/fragment_tela3">
+        <argument
+            android:name="nome"
+            app:argType="string" />
+        <argument
+            android:name="email"
+            app:argType="string" />
+    </fragment>
+
+</navigation>
